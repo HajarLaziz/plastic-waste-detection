@@ -45,3 +45,5 @@ runs/
 .DS_Store
 Thumbs.db
 .firebridge/
+
+!models/yolo11m_garbage.pt
