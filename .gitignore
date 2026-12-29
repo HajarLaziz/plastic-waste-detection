@@ -1,0 +1,47 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Generated outputs
+outputs/images/
+outputs/videos/
+outputs/reports/
+
+# SQLite database
+*.db
+*.sqlite
+*.sqlite3
+*.db-wal
+*.db-shm
+
+# Training datasets and results
+data/datasets/
+datasets/
+runs/
+
+# Model weights
+*.pt
+*.onnx
+
+# Archives
+*.zip
+
+# IDE and system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+.firebridge/
